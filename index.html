@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>iDigital</title>
+        <!-- css file -->
+        <link rel="stylesheet" href="css/style.css" />
+        <link rel="stylesheet" href="css/font.css" />
+    </head>
+    <body>
+       <div id="star" class="hidden"></div>
+
+        <div class="header">
+            <h1>
+                <a href="#">iDigital</a>
+            </h1>
+            <div id="menuBars" class="menu-bars" tabindex="0" aria-label="Menu">
+                <img src="assets/bars.svg" alt="bars" />
+            </div>
+        </div>
+        <div id="fullMenu" class="fullscreen-menu" role="dialog" aria-modal="true">
+            <div class="header">
+                <h1 class="menu-main">
+                    <a href="#">iDigital</a>
+                </h1>
+                <span id="closeMenu" class="close-btn">
+                    <img src="assets/cross.svg" alt="cross" />
+                </span>
+            </div>
+            <div class="menu-content">
+                <h3>About us</h3>
+                <div class="about-us">
+                    <div class="hover-wrapper">
+                        <div class="icon">
+                            <img src="assets/guidance_left-arrow.svg" alt="icon" />
+                        </div>
+                        <div class="heading-about">
+                            <h1>We are iDigital</h1>
+                            <p>
+                                We empower businesses with cutting-edge medical research services, seamless intelligent infrastructure, and expert appliance repair solutions. From securing your data to optimizing performance, we ensure
+                                efficiency, reliability, and innovation in every service.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="hover-wrapper">
+                        <div class="icon">
+                            <img src="assets/guidance_left-arrow.svg" alt="icon" />
+                        </div>
+                        <div class="heading-about">
+                            <h1>Mission</h1>
+                            <p>
+                                At iDigital, our mission is to deliver cutting-edge technology solutions that protect, repair, and innovate. We are committed to excellence in cyber security, electronics and appliance repair, retail
+                                services, and medical research empowering individuals and businesses worldwide through reliability, precision, and progress.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="hover-wrapper">
+                        <div class="icon">
+                            <img src="assets/guidance_left-arrow.svg" alt="icon" />
+                        </div>
+                        <div class="heading-about">
+                            <h1>Vision</h1>
+                            <p>To be a global leader in integrated tech solutions redefining security, service, and innovation across industries, while shaping a smarter, safer, and more connected future for all.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="grid">
+                    <div class="location">
+                        <h2>USA</h2>
+                        <p>New Orleans: 1851 Rousseau St New Orleans, LA 70130</p>
+                    </div>
+                    <div class="location">
+                        <h2>USA</h2>
+                        <p>Kenner: 4041 Williams Blvd B2, Kenner, LA 70065</p>
+                    </div>
+                    <div class="location">
+                        <h2>UAE</h2>
+                        <p>Discovery Gardens 5 Building 107, Apt 106, Dubai, United Arab Emirates.</p>
+                    </div>
+                    <div class="location">
+                        <h2>France</h2>
+                        <p>141 Av.des Hauts De Canet, 66140 Canet-en-Roussillon, France</p>
+                    </div>
+                    <div class="location">
+                        <h2>Palestine</h2>
+                        <p>Al-Masyoun St, Tirawi Building, 3rd Floor, Ramallah-Jerusalem 00972</p>
+                    </div>
+                    <div class="location">
+                        <h2>Russia</h2>
+                        <p>Prospect Lenina 41A, Kabardioi Balkaria Repulic, Nalchik 360006</p>
+                    </div>
+                    <div class="location">
+                        <h2>Georgia</h2>
+                        <p>7 Marshal Archil Gelovani AveT'bilisi, Georgia 0186</p>
+                    </div>
+                    <div class="location">
+                        <h2>Brazil</h2>
+                        <p>Rua das Palmas n46 - Palmeiras I Dracena- São Paulo - Brazil CEP 17911204</p>
+                    </div>
+                    <div class="location">
+                        <h2>Turkey</h2>
+                        <p>İnönü Cd. No: 38 D:20Beşyol, Sahrayı Cedit, 34734 Küçükçekmece/İstanbul, Türkiye</p>
+                    </div>
+                    <div class="location">
+                        <h2>USA Reail locations</h2>
+                        <p>
+                            . 3308 Green Acres Rd, Metairie, LA 70003 <br />
+                            . 2105 W Esplanade Ave, Suite C1, Kenner, LA 70065
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-section">
+            <video id="bgVideo" class="background-video" autoplay loop muted playsinline>
+                <source src="assets/default.mp4" type="video/mp4" />
+                Your browser does not support the video tag.
+            </video>
+            <div class="overlay"></div>
+            <div class="hero-buttons">
+                <button class="hero-btn  hero-btn-intel" data-video="assets/intelligence.mp4" data-link="https://intelligence.idigitalusa.com">
+                    <sub>
+                        <img src="assets/arrow.svg" alt="Intelligence Icon" />
+                    </sub>
+                    Intelligence Division
+                </button>
+
+                <button class="hero-btn  hero-btn-medi" data-video="assets/medical.mp4" data-link="https://medical.idigitalusa.com">
+                    <sub class="on-mobile"><img src="assets/arrow.svg" alt="arrow" /></sub>
+                    <sup class="on-desktop"><img src="assets/arrow-bottom.svg" alt="Medical Icon" /></sup>
+                    Medical Research
+                </button>
+
+                <button class="hero-btn  hero-btn-elec" data-videos="assets/electronics.mp4,assets/appliances.mp4" data-link="https://electronics.idigitalusa.com">
+                    <sub>
+                        <img src="assets/arrow.svg" alt="Electronics Icon" />
+                    </sub>
+                    Electronics & Appliances
+                </button>
+            </div>
+        </div>
+        <div class="footer">
+            <div class="footer-track">
+                <a href="#"><img src="assets/250px-Miele_logo.svg.png" alt="logo" /></a>
+                <a href="#"><img src="assets/Admiral_(electrical_appliances)_logo.svg.png" alt="logo" /></a>
+                <a href="#"><img src="assets/Black+Decker_Logo.svg.png" alt="logo" /></a>
+                <a href="#"><img src="assets/Bosch-logo.svg.png" alt="logo" /></a>
+                <a href="#"><img src="assets/Braun_logo_1990er.svg.png" alt="logo" /></a>
+                <a href="#"><img src="assets/checkpoint.png" alt="logo" /></a>
+                <a href="#"><img src="assets/cisco.png" alt="logo" /></a>
+                <a href="#"><img src="assets/crowdstrike.png" alt="logo" /></a>
+                <a href="#"><img src="assets/Cyber_Intelligent_02.png" alt="logo" /></a>
+                <a href="#"><img src="assets/Electrolux_2015.svg.png" alt="logo" /></a>
+                <a href="#"><img src="assets/fortinet.png" alt="logo" /></a>
+                <a href="#"><img src="assets/Gaggia_logo.svg.png" alt="logo" /></a>
+                <a href="#"><img src="assets/General_Electric_logo.svg.png" alt="logo" /></a>
+                <a href="#"><img src="assets/Haier_logo.svg.png" alt="logo" /></a>
+                <a href="#"><img src="assets/kapersy.png" alt="logo" /></a>
+                <a href="#"><img src="assets/LG_logo_(2014).svg.png" alt="logo" /></a>
+                <a href="#"><img src="assets/Liebherr-Logo.svg.png" alt="logo" /></a>
+                <a href="#"><img src="assets/macfee.png" alt="logo" /></a>
+                <a href="#"><img src="assets/Midea.svg.png" alt="logo" /></a>
+                <a href="#"><img src="assets/New_Beko_logo.svg.png" alt="logo" /></a>
+                <a href="#"><img src="assets/pelato.png" alt="logo" /></a>
+                <a href="#"><img src="assets/tende.png" alt="logo" /></a>
+                <a href="#"><img src="assets/Whirlpool_Corporation_Logo_(as_of_2017).svg.png" alt="logo" /></a>
+                <a href="#"><img src="assets/Wolf_(logo).svg.png" alt="logo" /></a>
+                <a href="#"><img src="assets/Xiaomi_logo_(2021-).svg.png" alt="logo" /></a>
+
+                <a href="#"><img src="assets/amazon-2-logo-svgrepo-com.svg" alt="logo" /></a>
+                <a href="#"><img src="assets/amazon-web-services-logo-svgrepo-com.svg" alt="logo" /></a>
+                <a href="#"><img src="assets/apple-logo-svgrepo-com.svg" alt="logo" /></a>
+                <a href="#"><img src="assets/asus-6630-logo-svgrepo-com.png" alt="logo" /></a>
+                <a href="#"><img src="assets/bose-logo-svgrepo-com.svg" alt="logo" /></a>
+                <a href="#"><img src="assets/chatgpt-6.svg" alt="logo" /></a>
+                <a href="#"><img src="assets/cisco-2-logo-svgrepo-com.svg" alt="logo" /></a>
+                <a href="#"><img src="assets/dell-2-logo-svgrepo-com.svg" alt="logo" /></a>
+                <a href="#"><img src="assets/docker-1-logo-svgrepo-com.svg" alt="logo" /></a>
+                <a href="#"><img src="assets/docker-1-logo-svgrepo-com.svg" alt="logo" /></a>
+                <a href="#"><img src="assets/ebay-logo-svgrepo-com.svg" alt="logo" /></a>
+                <a href="#"><img src="assets/ethereum-logo-svgrepo-com.svg" alt="logo" /></a>
+                <a href="#"><img src="assets/general-electric-logo-svgrepo-com.svg" alt="logo" /></a>
+                <a href="#"><img src="assets/google-icon-logo-svgrepo-com.svg" alt="logo" /></a>
+                <a href="#"><img src="assets/ibm-logo-svgrepo-com.svg" alt="logo" /></a>
+                <a href="#"><img src="assets/jbl-2-logo-svgrepo-com.svg" alt="logo" /></a>
+                <a href="#"><img src="assets/lenovo-1-logo-svgrepo-com.svg" alt="logo" /></a>
+                <a href="#"><img src="assets/microsoft-logo-svgrepo-com.svg" alt="logo" /></a>
+                <a href="#"><img src="assets/nokia-3-logo-svgrepo-com.svg" alt="logo" /></a>
+                <a href="#"><img src="assets/nvidia-logo-svgrepo-com.svg" alt="logo" /></a>
+                <a href="#"><img src="assets/oracle-6-logo-svgrepo-com.svg" alt="logo" /></a>
+                <a href="#"><img src="assets/panasonic-logo-svgrepo-com.png" alt="logo" /></a>
+                <a href="#"><img src="assets/philips-new-logo-svgrepo-com.svg" alt="logo" /></a>
+                <a href="#"><img src="assets/php-logo-svgrepo-com.png" alt="logo" /></a>
+                <a href="#"><img src="assets/samsung-1-logo-svgrepo-com.png" alt="logo" /></a>
+                <a href="#"><img src="assets/siemens-logo-svgrepo-com.png" alt="logo" /></a>
+                <a href="#"><img src="assets/sony-2-logo-svgrepo-com.png" alt="logo" /></a>
+                <a href="#"><img src="assets/spacex-logo-svgrepo-com.svg" alt="logo" /></a>
+                <a href="#"><img src="assets/tesla-motors-logo-svgrepo-com.svg" alt="logo" /></a>
+                <a href="#"><img src="assets/toshiba-leading-innovation-logo-svgrepo-com.svg" alt="logo" /></a>
+                <a href="#"><img src="assets/xbox-one-logo-svgrepo-com.svg" alt="logo" /></a>
+                <a href="#"><img src="assets/xiaomi-1-logo-svgrepo-com.svg" alt="logo" /></a>
+
+                <!-- Duplicate -->
+            </div>
+        </div>
+
+        <!-- GSAP CDN -->
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+        <!-- js file -->
+        <script src="js/script.js"></script>
+        <script src="js/cursor.js"></script>
+    </body>
+</html>
